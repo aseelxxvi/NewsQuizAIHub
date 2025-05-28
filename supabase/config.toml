@@ -1,0 +1,5 @@
+
+project_id = "kznmprjhcwzlqpgovnrk"
+
+[functions.fetch-news]
+verify_jwt = false
